@@ -79,9 +79,8 @@ No other roles (e.g., driver, monitor) are in scope.
 | FR-11 | The route report page displays school times, the schools on the route, and the students associated with each school |
 
 ## 6. Constraints
-
-- Must reuse the existing Hostinger VPS / Docker infrastructure already used for TransRota (no separate hosting budget assumed)
 - Backend must be built in Java / Spring Boot
+- PostgreSQL for DB
 - No fixed delivery deadline
 - Only two user roles exist (parent, admin) — no driver/monitor functionality is in scope
 - Payment requires integration with an external gateway (not yet selected)
