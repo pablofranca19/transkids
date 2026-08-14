@@ -79,4 +79,3 @@ No other roles (e.g., driver, monitor) are in scope.
 - No fixed delivery deadline
 - Only two user roles exist (parent, admin) — no driver/monitor functionality is in scope
 - Payment requires integration with an external gateway (not yet selected)
-
