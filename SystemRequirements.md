@@ -80,16 +80,3 @@ No other roles (e.g., driver, monitor) are in scope.
 - Only two user roles exist (parent, admin) — no driver/monitor functionality is in scope
 - Payment requires integration with an external gateway (not yet selected)
 
-## 7. Open Items for Further Definition
-
-*(This section is intentionally left for you, as the developer, to expand as needed.)*
-
-- [ ] Which payment gateway will be integrated (Pix provider, card processor)?
-- [ ] Specific authentication/authorization mechanism (e.g., session vs. JWT, password policy)
-- [ ] Data retention and privacy handling for student/guardian personal data
-- [ ] Report format/content details beyond "general dashboard" (which metrics?)
-- [ ] Notification mechanism for announcements (email, in-app only, etc.)
-- [ ] Whether parents can register more than one student per account
-- [ ] Route creation/management workflow — who defines routes, and how are they linked to schools?
-- [ ] File storage strategy for proof-of-payment attachments
-- [ ] Performance, availability, and backup requirements given the small expected scale
