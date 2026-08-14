@@ -3,7 +3,9 @@
 ## 1. Overview
 
 **Project name:** Trans Kids
+
 **Type:** Web portal
+
 **Owner/Client:** Elaine Cristina de Souza Alves
 **Developer:** Pablo
 **Objective:** Provide an interactive portal that makes it easier and faster for parents (clients) of the school transport service to manage their registration, contract, and monthly payments, while giving the business owner (admin) a dashboard to manage routes, students, and reports.
