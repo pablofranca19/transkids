@@ -54,14 +54,15 @@ No other roles (e.g., driver, monitor) are in scope.
 
 | ID | Category | Requirement |
 |---|---|---|
-| NFR-01 | Security | Admin access must be protected by authentication with credential validation (per FR-08); the scope and rules of this validation are *[to be defined by the developer]* |
-| NFR-02 | Security | Parent accounts must be protected by authentication (per FR-01); password handling should follow standard secure practices *[to be defined by the developer]* |
-| NFR-03 | Data Privacy | The system stores personal data of minors (students) and their guardians; access to this data should be restricted to the parent who registered it and the admin *[specific compliance requirements, e.g. LGPD, to be defined by the developer]* |
+| NFR-01 | Security | Admin access must be protected by authentication with credential validation (per FR-08)* |
+| NFR-02 | Security | Parent accounts must be protected by authentication (per FR-01); password handling should follow standard secure practices, such as hashing |
+| NFR-03 | Data Privacy | The system stores personal data of minors (students) and their parents; access to this data should be restricted to the parent who registered it and the admin *[specific compliance requirements, e.g. LGPD, to be defined]* |
 | NFR-04 | Payments | Payment data/proof handling must be secured; gateway integration should follow the provider's security requirements *[gateway to be selected]* |
-| NFR-05 | Hosting/Infra | The system will run on the existing Hostinger VPS via Docker, alongside other projects (e.g., TransRota) — *[reverse proxy / resource allocation to be defined]* |
+| NFR-05 | Hosting/Infra | The system will run on the existing VPS — *[reverse proxy / resource allocation to be defined]* |
 | NFR-06 | Usability | The portal should be usable by non-technical parents without assistance |
-| NFR-07 | Performance | *[Not specified — open for developer to define given the small expected scale (dozens of families)]* |
-| NFR-08 | Availability | *[Not specified — open for developer to define]* |
+| NFR-07 | Availability | The system must be available specially at the end of each month, when payments are charged |
+| NFR-08 | The payment gateway generated token (PIX QR Code, for example) must expire 10 minutes after its generation |
+| NFR-09 | The authentication must be based on JWT |
 
 ## 5. Acceptance Criteria
 
