@@ -61,8 +61,8 @@ No other roles (e.g., driver, monitor) are in scope.
 | NFR-05 | Hosting/Infra | The system will run on the existing VPS — *[reverse proxy / resource allocation to be defined]* |
 | NFR-06 | Usability | The portal should be usable by non-technical parents without assistance |
 | NFR-07 | Availability | The system must be available specially at the end of each month, when payments are charged |
-| NFR-08 | The payment gateway generated token (PIX QR Code, for example) must expire 10 minutes after its generation |
-| NFR-09 | The authentication must be based on JWT |
+| NFR-08 | Availability | The payment gateway generated token (PIX QR Code, for example) must expire 10 minutes after its generation |
+| NFR-09 | Security |  The authentication must be based on JWT |
 
 ## 5. Acceptance Criteria
 
