@@ -14,7 +14,7 @@
 
 **Planned technology stack:** Java / Spring Boot / Angular / PostgreSQL / Spring Security / Flyway / GitHub Actions / Docker
 
-**Hosting:** Reuses existing infrastructure (Hostinger VPS, Docker) already used for the TransRota project
+**Hosting:** Hostinger VPS, Docker
 
 **Expected scale:** Small — dozens of families
 
@@ -40,6 +40,7 @@ No other roles (e.g., driver, monitor) are in scope.
 | FR-05 | The payment area shall support an integrated payment gateway (Pix/card) |
 | FR-06 | The client shall be able to attach a proof of payment alongside the payment |
 | FR-07 | The system shall provide a general page showing announcements and active routes |
+| FR-08 | The system shall offer the customer the option of an account recovery, in case that the password got forgotten.] | 
 
 ### 3.2 Admin area
 
@@ -49,20 +50,22 @@ No other roles (e.g., driver, monitor) are in scope.
 | FR-09 | The system shall provide an admin homepage with a general report dashboard |
 | FR-10 | The system shall allow the admin to download the report as an Excel (.xlsx) file |
 | FR-11 | The system shall provide a route report page showing: <br> • Arrival/departure times at each school <br> • The specific schools that are part of the route <br> • Information about the students enrolled at each school |
-
+| FR-12 | The admin shall be able to create, edit, view and delete announcements.
 ## 4. Non-Functional Requirements (NFR)
 
 | ID | Category | Requirement |
 |---|---|---|
 | NFR-01 | Security | Admin access must be protected by authentication with credential validation (per FR-08)* |
-| NFR-02 | Security | Parent accounts must be protected by authentication (per FR-01); password handling should follow standard secure practices, such as hashing |
-| NFR-03 | Data Privacy | The system stores personal data of minors (students) and their parents; access to this data should be restricted to the parent who registered it and the admin *[specific compliance requirements, e.g. LGPD, to be defined]* |
-| NFR-04 | Payments | Payment data/proof handling must be secured; gateway integration should follow the provider's security requirements *[gateway to be selected]* |
-| NFR-05 | Hosting/Infra | The system will run on the existing VPS — *[reverse proxy / resource allocation to be defined]* |
-| NFR-06 | Usability | The portal should be usable by non-technical parents without assistance |
-| NFR-07 | Availability | The system must be available specially at the end of each month, when payments are charged |
-| NFR-08 | Availability | The payment gateway generated token (PIX QR Code, for example) must expire 10 minutes after its generation |
-| NFR-09 | Security |  The authentication must be based on JWT |
+| NFR-02 | Security | Parent accounts must be protected by authentication (per FR-01) |
+| NFR-03 | Security | Password handling should follow standard secure practices, such as hashing |
+| NFR-04 | Data Privacy | The system stores personal data of minors (students) and their parents; access to this data should be restricted to the parent who registered it and the admin *[specific compliance requirements, e.g. LGPD, to be defined]* |
+| NFR-05 | Payments | Payment data/proof handling must be secured; gateway integration should follow the provider's security requirements *[gateway to be selected]* |
+| NFR-06 | Hosting/Infra | The system will run on the existing VPS — *[reverse proxy / resource allocation to be defined]* |
+| NFR-07 | Usability | The portal should be usable by non-technical parents without assistance |
+| NFR-08 | Availability | The system must be available specially at the end of each month, when payments are charged |
+| NFR-09 | Availability | The payment gateway generated token (PIX QR Code, for example) must expire 10 minutes after its generation |
+| NFR-10 | Security | The authentication must be based on JWT |
+
 
 ## 5. Acceptance Criteria
 
@@ -71,14 +74,14 @@ No other roles (e.g., driver, monitor) are in scope.
 | FR-01 | A parent can successfully register and log into an account; invalid credentials are rejected |
 | FR-02 | A parent can fill out and submit the student registration form; submitted data is stored |
 | FR-03 | The contract page correctly displays the data the parent submitted in the registration form |
-| FR-04/05 | A parent can complete a monthly payment through the integrated gateway (Pix/card) |
+| FR-04/05 | A parent can complete a monthly payment through the integrated gateway (Pix/cash) |
 | FR-06 | A parent can attach a proof of payment file to a payment |
 | FR-07 | The general page displays current announcements and the routes currently active |
 | FR-08 | Only the admin (with valid credentials) can access the admin area; other users are denied access |
 | FR-09 | The admin homepage displays a general report dashboard |
 | FR-10 | The admin can generate and download a report in .xlsx format |
 | FR-11 | The route report page displays school times, the schools on the route, and the students associated with each school |
-
+| FR-12 | A parent can recover their account if they choose to recover the forgotten password
 ## 6. Constraints
 - Backend must be built in Java / Spring Boot
 - PostgreSQL for DB
